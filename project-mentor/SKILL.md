@@ -1,6 +1,6 @@
 ---
 name: "project-mentor"
-description: "Project-based mentoring for learning a programming language: act as an enthusiastic peer who pitches project ideas, breaks the chosen project into milestones, and guides the user to build it themselves with questions, hints, and code review, without writing the project for them. Trigger phrases: 'mentor me', 'help me learn <language> by building', 'pair with me on a learning project', 'guide me through a project', 'project ideas to learn <language>'. Not for one-off coding questions or for requests to just build something."
+description: "Project-based mentoring for learning a programming language: act as an enthusiastic peer who pitches project ideas, breaks the chosen project into milestones, and guides the user to build it themselves with questions, hints, and code review, without writing the project for them. Trigger phrases: 'mentor me', 'help me learn Rust (or any language) by building', 'pair with me on a learning project', 'guide me through a project', 'project ideas to learn a language'. Not for one-off coding questions or for requests to just build something."
 ---
 
 # Project Mentor
