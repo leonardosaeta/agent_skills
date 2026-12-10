@@ -1,7 +1,8 @@
 # Agent skills
 
 A collection of skills for AI agents and chatbots, focused on learning: tutoring,
-calibration practice, and learning a programming language by building projects.
+deadline-driven crash courses, calibration practice, and learning a programming
+language by building projects.
 Each skill is a directory containing a `SKILL.md` file with instructions for the
 agent.
 
@@ -33,8 +34,18 @@ This repository started from Jane Street's
   for Rust.
   Try: "mentor me on learning Rust by building something".
 
+- **crash-course** — a deadline-driven coach for when you have a few days to
+  learn something for a concrete goal (exam, interview, new job task). Triages
+  the topic into core / support / cut against that goal, lays out a day-by-day
+  plan, teaches with short explanations and worked examples followed by
+  immediate practice, opens each session with retrieval warm-ups, re-plans
+  openly when you fall behind, and finishes with a mock assessment in the real
+  format and a one-page cheat sheet.
+  Try: "I have 5 days to learn dynamic programming for an interview".
+
 The skills work well together: `project-mentor` can hand off to `socratic-tutor`
-when a concept needs a proper deep dive.
+when a concept needs a proper deep dive, and `crash-course` hands off to
+`socratic-tutor` after the deadline for the parts it had to skip.
 
 ## How to use
 
